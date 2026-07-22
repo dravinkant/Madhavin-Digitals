@@ -1,6 +1,6 @@
 {
   "name": "My Madhavin",
-  "short_name": "MYMADHAVIN",
+  "short_name": "MY MADHAVIN",
   "description": "Fast Access, Secured & Works Offline",
   "start_url": "https://madhavindigital.blogspot.com/",
   "display": "standalone",
@@ -8,7 +8,7 @@
   "theme_color": "#a8dadc",
   "icons": [
     {
-      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguAj36JoUl6luaUP-8LoszljUJG6XdOszL7DtfN0jnHYZw1-RCzoKKhaO2bfyXVP0nediJbbcYNV66G1UAd_Pbn7h9SQHzs3fODc92mk32B76kKs8YKLWAOFM8BrrRO6FkGTOpUDYmpEwKuSvb9V_dKRX-Ds-Zw2EYazMI_SBeNfuiB5VR9SN1D0szf9cm/s1600/md%20logo%20v2.1.png",
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCJ7aHqI3t2hPxMtiqOm6fpa7FC1rBGH5DTfB8FPoGZsKJVdK3zjZ3I52sxQXW0md9X-SxrHfbj4oXg0SaPzNjPLBsVxEmYTRGc4QS3lXZ2Gg69IxiCzNdQFTTUZKz_PDvpXPkacfdxoaytWQzEEkMvv7d03EwuPGu2xXMU-MFl_5VcHmnL8ixctVyyk1-/s1600/md%20logo%20v2.1.0.png",
       "sizes": "192x192",
       "type": "image/png"
     },
