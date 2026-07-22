@@ -1,16 +1,21 @@
 {
-  "short_name": "MYMADHAVIN",
   "name": "My Madhavin",
+  "short_name": "MYMADHAVIN",
+  "description": "Fast Access, Secured & Works Offline",
+  "start_url": "https://madhavindigital.blogspot.com/",
+  "display": "standalone",
+  "background_color": "#fdfbf7",
+  "theme_color": "#a8dadc",
   "icons": [
     {
-      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwjiWgfn4m6uFPkOw-HibAsZl9Sz9W4Lc5Nw7CGVBGmL0nODBPOVxpFlrYOPj4v2p3FRj3MbZ0_T2159UPk8zcj38V_RxBI7p5OiiFf4FE0lAOwoxDlHzrW139B98uaD9TLEb1SpZKNknZGkNCct5yAiEOVp7qpgXEtz9OUrdhb-I1zvdF192V2hVlztt3/s1600/MD%20Logo.png",
-      "type": "image/svg+xml",
-      "sizes": "512x512"
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguAj36JoUl6luaUP-8LoszljUJG6XdOszL7DtfN0jnHYZw1-RCzoKKhaO2bfyXVP0nediJbbcYNV66G1UAd_Pbn7h9SQHzs3fODc92mk32B76kKs8YKLWAOFM8BrrRO6FkGTOpUDYmpEwKuSvb9V_dKRX-Ds-Zw2EYazMI_SBeNfuiB5VR9SN1D0szf9cm/s1600/md%20logo%20v2.1.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJJsxSDuGfe-q0wB-l0CdozettuGieDwOYMZaPrK9YRZCfdsXASLOsLhNS9wlUYnnLHHzuL4RZRBTTZzB0DXKS8xdpiTOPuXu1WN9Q1QhXjizmKvPrGvSNVLcnsxZxfF0Vc9Riwf8o2gBsKHxXmA8Gvp5dNKvYG9CrrAlpni-WVWtLPyxz7__p73KlulBD/s1600/md%20logo%20v2.0.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
-  ],
-  "start_url": "https://madhavindigital.blogspot.com/",
-  "background_color": "#ffffff",
-  "theme_color": "#f57c00",
-  "display": "standalone",
-  "orientation": "portrait"
+  ]
 }
